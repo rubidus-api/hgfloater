@@ -1,3 +1,5 @@
+> **HGFloater has moved to [RubraBox](https://github.com/rubidus-api/rubrabox).** This repository and the HGFloater site are no longer developed or updated; all further work happens in RubraBox ([homepage](https://rubidus-api.github.io/rubrabox/) · [latest release](https://github.com/rubidus-api/rubrabox/releases/latest)).
+
 [한국어](README.ko.md) | **English** — **HGFloater v0.18.4** — [Pages](https://rubidus-api.github.io/hgfloater/) — [EXE(x64)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.4/hgfloater.exe) · [PDF(en)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.4/hgfloater-manual-0.18.4-en.pdf) · [PDF(ko)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.4/hgfloater-manual-0.18.4-ko.pdf) · [HTML(en)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.4/hgfloater-manual-0.18.4-en-html.zip) · [HTML(ko)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.4/hgfloater-manual-0.18.4-ko-html.zip)
 
 # HGFloater
