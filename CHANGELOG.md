@@ -6,6 +6,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [v0.18.4] - 2026-11-29
+
+### Changed
+- **The homepage has a new layout**: what the program is, why it was made, and each feature with its
+  screenshot, in English and Korean.
+- The F1 help and the manual are shorter: a few rows about hardware-specific options are gone. The
+  program itself behaves as before.
+
+### Fixed
+- **The manual's PDF puts the page number on the outer edge**, opposite the binding margin. It was on
+  the binding side.
+- The status section states what has not been verified yet, instead of saying it is checked by hand.
+
 ## [v0.18.3] - 2026-11-28
 
 ### Added

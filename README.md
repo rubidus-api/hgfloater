@@ -1,4 +1,4 @@
-[한국어](README.ko.md) | **English** — **HGFloater v0.18.3** — [Pages](https://rubidus-api.github.io/hgfloater/) — [EXE(x64)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.3/hgfloater.exe) · [PDF(en)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.3/hgfloater-manual-0.18.3-en.pdf) · [PDF(ko)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.3/hgfloater-manual-0.18.3-ko.pdf) · [HTML(en)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.3/hgfloater-manual-0.18.3-en-html.zip) · [HTML(ko)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.3/hgfloater-manual-0.18.3-ko-html.zip)
+[한국어](README.ko.md) | **English** — **HGFloater v0.18.4** — [Pages](https://rubidus-api.github.io/hgfloater/) — [EXE(x64)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.4/hgfloater.exe) · [PDF(en)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.4/hgfloater-manual-0.18.4-en.pdf) · [PDF(ko)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.4/hgfloater-manual-0.18.4-ko.pdf) · [HTML(en)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.4/hgfloater-manual-0.18.4-en-html.zip) · [HTML(ko)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.4/hgfloater-manual-0.18.4-ko-html.zip)
 
 # HGFloater
 
@@ -6,7 +6,7 @@ A floating clock that opens into a task switcher, launcher and control panel
 for **Windows 11**: one portable executable of about 700 KB, written in pure C
 against the Win32 API, with no installer and no runtime.
 
-**v0.18.3** — built 2026-11-28
+**v0.18.4** — built 2026-11-29
 
 [Homepage](https://rubidus-api.github.io/hgfloater/) · [User manual](https://rubidus-api.github.io/hgfloater/en/) · [사용 설명서](https://rubidus-api.github.io/hgfloater/ko/)
 
@@ -28,7 +28,7 @@ that floats wherever you park it, on any monitor or on the taskbar itself:
 
 ## Download and install
 
-**[Download hgfloater.exe — v0.18.3, 700 KB](https://github.com/rubidus-api/hgfloater/releases/latest/download/hgfloater.exe)** · [All releases](https://github.com/rubidus-api/hgfloater/releases)
+**[Download hgfloater.exe — v0.18.4, 700 KB](https://github.com/rubidus-api/hgfloater/releases/latest/download/hgfloater.exe)** · [All releases](https://github.com/rubidus-api/hgfloater/releases)
 
 Windows 11 or later, 64-bit. There is no installer: put `hgfloater.exe`
 anywhere and run it. The file is unsigned, so each release lists its SHA-256;

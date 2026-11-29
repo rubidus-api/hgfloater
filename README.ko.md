@@ -1,11 +1,11 @@
-**한국어** | [English](README.md) — **HGFloater v0.18.3** — [Pages](https://rubidus-api.github.io/hgfloater/) — [EXE(x64)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.3/hgfloater.exe) · [PDF(en)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.3/hgfloater-manual-0.18.3-en.pdf) · [PDF(ko)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.3/hgfloater-manual-0.18.3-ko.pdf) · [HTML(en)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.3/hgfloater-manual-0.18.3-en-html.zip) · [HTML(ko)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.3/hgfloater-manual-0.18.3-ko-html.zip)
+**한국어** | [English](README.md) — **HGFloater v0.18.4** — [Pages](https://rubidus-api.github.io/hgfloater/) — [EXE(x64)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.4/hgfloater.exe) · [PDF(en)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.4/hgfloater-manual-0.18.4-en.pdf) · [PDF(ko)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.4/hgfloater-manual-0.18.4-ko.pdf) · [HTML(en)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.4/hgfloater-manual-0.18.4-en-html.zip) · [HTML(ko)](https://github.com/rubidus-api/hgfloater/releases/download/v0.18.4/hgfloater-manual-0.18.4-ko-html.zip)
 
 # HGFloater
 
 **윈도우 11**용으로, 떠 있는 시계를 누르면 작업 전환기 · 실행기 · 제어판이 펼쳐지는 프로그램입니다.
 순수 C 와 Win32 API 로 작성한 약 700 KB짜리 실행 파일 하나이고, 설치 과정도 런타임도 없습니다.
 
-**v0.18.3** — 빌드 2026-11-28
+**v0.18.4** — 빌드 2026-11-29
 
 [홈페이지](https://rubidus-api.github.io/hgfloater/ko.html) · [사용 설명서](https://rubidus-api.github.io/hgfloater/ko/) · [User manual](https://rubidus-api.github.io/hgfloater/en/)
 
@@ -25,7 +25,7 @@
 
 ## 내려받기와 설치
 
-**[hgfloater.exe 내려받기 — v0.18.3, 700 KB](https://github.com/rubidus-api/hgfloater/releases/latest/download/hgfloater.exe)** · [모든 릴리스](https://github.com/rubidus-api/hgfloater/releases)
+**[hgfloater.exe 내려받기 — v0.18.4, 700 KB](https://github.com/rubidus-api/hgfloater/releases/latest/download/hgfloater.exe)** · [모든 릴리스](https://github.com/rubidus-api/hgfloater/releases)
 
 윈도우 11 이상, 64비트에서 돕니다. 설치 과정이 없으니 `hgfloater.exe` 를 아무 곳에나 두고 실행하면
 됩니다. 서명이 없는 파일이라 릴리스마다 SHA-256 을 적어 둡니다. PowerShell 에서

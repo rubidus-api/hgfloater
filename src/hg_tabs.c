@@ -738,7 +738,8 @@ static DWORD WINAPI hg_tabs_worker(LPVOID unused)
 
             RECT window_rc;
             if (!GetWindowRect(batch[i], &window_rc) || window_rc.bottom <= window_rc.top) {
-                hg_tabs_store_result(batch[i], pid, L'U', L'-', TRUE, 0, s_titles, 0);
+                hg_tabs_store_result(batch[i], pid, L'U', L'-', TRUE, 0,
+                                     (const WCHAR (*)[HG_MAX_STR])s_titles, 0);
                 continue;
             }
             /* The upper quarter: the band a window's own tab strip lives in. */
@@ -774,7 +775,8 @@ static DWORD WINAPI hg_tabs_worker(LPVOID unused)
             }
 
             DWORD elapsed = hg_tabs_now_ms() - started;
-            hg_tabs_store_result(batch[i], pid, L'U', walk_note, count < 0, elapsed, s_titles,
+            hg_tabs_store_result(batch[i], pid, L'U', walk_note, count < 0, elapsed,
+                                 (const WCHAR (*)[HG_MAX_STR])s_titles,
                                  (count < 0) ? 0 : count);
         }
 
